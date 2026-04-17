@@ -6362,7 +6362,7 @@
 					]
 				},
 				"noReactNativeDeepImports": {
-					"description": "Succinct description of the rule.\nSee https://biomejs.dev/linter/rules/no-react-native-deep-imports",
+					"description": "Disallow deep imports from the react-native package.\nSee https://biomejs.dev/linter/rules/no-react-native-deep-imports",
 					"anyOf": [
 						{ "$ref": "#/$defs/NoReactNativeDeepImportsConfiguration" },
 						{ "type": "null" }
